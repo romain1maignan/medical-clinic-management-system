@@ -55,9 +55,11 @@ Medical-Clinic/
 
 **Setup may require additional local configuration**, including regenerating the Entity Framework database-first model if your SQL Server connection differs from the original development setup. No build or end-to-end test was performed as part of preparing this GitHub package.
 
-## Screenshots
+## Application Screenshot
 
-Add screenshots of your running application in a `screenshots/` directory after verifying that they contain **only fictitious demonstration data**. Examples: login, main menu, patient management, appointments, room management, and reports.
+The following screenshot shows the Medical Clinic Management System application.
+
+![Medical Clinic Management System Dashboard](medical-clinic-dashboard.png)
 
 ## Security and limitations
 
