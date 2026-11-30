@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="1fe6af6bc9614cb6a807a00d1e5faf4c" Name="Diagram1" ZoomLevel="58">
+        <EntityTypeShape EntityType="HealthCareClinicDB_group3Model.Appointment" Width="1.5" PointX="5.25" PointY="5.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="HealthCareClinicDB_group3Model.Billing" Width="1.5" PointX="7.5" PointY="5.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="HealthCareClinicDB_group3Model.Doctor" Width="1.5" PointX="3" PointY="5.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="HealthCareClinicDB_group3Model.DoctorSchedule" Width="1.5" PointX="6.375" PointY="9.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="HealthCareClinicDB_group3Model.MedicalRecord" Width="1.5" PointX="10.5" PointY="5.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="HealthCareClinicDB_group3Model.Patient" Width="1.5" PointX="3" PointY="0.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="HealthCareClinicDB_group3Model.Room" Width="1.5" PointX="2.375" PointY="9.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="HealthCareClinicDB_group3Model.User" Width="1.5" PointX="0.75" PointY="5.375" IsExpanded="true" />
+        <AssociationConnector Association="HealthCareClinicDB_group3Model.FK_Appointments_Doctors" ManuallyRouted="false" />
+        <AssociationConnector Association="HealthCareClinicDB_group3Model.FK_Appointments_Patients" ManuallyRouted="false" />
+        <AssociationConnector Association="HealthCareClinicDB_group3Model.FK_Appointments_Rooms" ManuallyRouted="false" />
+        <AssociationConnector Association="HealthCareClinicDB_group3Model.FK_Billing_Appointments" ManuallyRouted="false" />
+        <AssociationConnector Association="HealthCareClinicDB_group3Model.FK_Records_Appointments" ManuallyRouted="false" />
+        <AssociationConnector Association="HealthCareClinicDB_group3Model.FK_Doctors_Users" ManuallyRouted="false" />
+        <AssociationConnector Association="HealthCareClinicDB_group3Model.FK_Schedules_Doctors" ManuallyRouted="false" />
+        <AssociationConnector Association="HealthCareClinicDB_group3Model.FK_Records_Patients" ManuallyRouted="false" />
+        <AssociationConnector Association="HealthCareClinicDB_group3Model.FK_Records_Users" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>

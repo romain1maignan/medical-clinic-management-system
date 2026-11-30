@@ -1,0 +1,31 @@
+# Visual Studio / local IDE state
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Build artifacts
+**/bin/
+**/obj/
+[Dd]ebug/
+[Rr]elease/
+
+# NuGet restored dependencies
+packages/
+*.nupkg
+
+# Local secrets and temporary data
+.env
+.env.*
+*.pfx
+*.p12
+*.snk
+*.bak
+*.mdf
+*.ldf
+*.log
+
+# OS temporary files
+Thumbs.db
+.DS_Store
